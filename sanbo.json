@@ -1,0 +1,1794 @@
+{
+    "BiomindOverview": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 12,
+            "Philips": 4,
+            "SIEMENS": 4
+        },
+        "ManufacturersModelName": {},
+        "repetiontime": {},
+        "echotime": {},
+        "flipangle": {},
+        "slicethickness": {},
+        "acquisitionmatrix": {}
+    },
+    "OSAG T1 +C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 5
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 5
+        },
+        "repetiontime": {
+            "2275.0": 2,
+            "2294.28": 1,
+            "2292.0": 2
+        },
+        "echotime": {
+            "19.184": 3,
+            "28.632": 2
+        },
+        "flipangle": {
+            "111.0": 5
+        },
+        "slicethickness": {
+            "5.0": 5
+        },
+        "acquisitionmatrix": {
+            "0*320*192*0": 5
+        }
+    },
+    "OAx T2 FLAIR": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 11
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10,
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "8000.0": 10,
+            "8808.0": 1
+        },
+        "echotime": {
+            "148.05": 1,
+            "148.41": 2,
+            "140.94": 1,
+            "146.25": 1,
+            "147.87": 3,
+            "146.79": 1,
+            "148.23": 1,
+            "146.43": 1
+        },
+        "flipangle": {
+            "111.0": 10,
+            "160.0": 1
+        },
+        "slicethickness": {
+            "5.5": 10,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*224*0": 10,
+            "0*288*192*0": 1
+        }
+    },
+    "OAx DWI Asset": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 10
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10
+        },
+        "repetiontime": {
+            "2300.0": 10
+        },
+        "echotime": {
+            "63.2": 8,
+            "63.1": 1,
+            "63.0": 1
+        },
+        "flipangle": {
+            "90.0": 10
+        },
+        "slicethickness": {
+            "5.5": 9,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "128*0*0*128": 10
+        }
+    },
+    "OCOR T1 +C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 5
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 5
+        },
+        "repetiontime": {
+            "2275.0": 1,
+            "2403.78": 1,
+            "2293.5": 1,
+            "2403.84": 1,
+            "2292.66": 1
+        },
+        "echotime": {
+            "19.168": 1,
+            "28.632": 1,
+            "19.152": 1,
+            "28.656": 1,
+            "28.68": 1
+        },
+        "flipangle": {
+            "111.0": 5
+        },
+        "slicethickness": {
+            "5.0": 3,
+            "6.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*320*192*0": 5
+        }
+    },
+    "OAx T1+C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 10
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10
+        },
+        "repetiontime": {
+            "1777.74": 4,
+            "1776.96": 3,
+            "1777.98": 1,
+            "1777.26": 1,
+            "1777.2": 1
+        },
+        "echotime": {
+            "19.648": 4,
+            "19.552": 1,
+            "19.68": 1,
+            "19.536": 2,
+            "19.584": 1,
+            "19.568": 1
+        },
+        "flipangle": {
+            "111.0": 10
+        },
+        "slicethickness": {
+            "5.5": 9,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*320*256*0": 10
+        }
+    },
+    "Screen Save": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 11
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10,
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {},
+        "echotime": {},
+        "flipangle": {},
+        "slicethickness": {},
+        "acquisitionmatrix": {}
+    },
+    "Exponential Apparent Diffusion Coefficient": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 10
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10
+        },
+        "repetiontime": {
+            "2300.0": 10
+        },
+        "echotime": {
+            "63.2": 8,
+            "63.1": 1,
+            "63.0": 1
+        },
+        "flipangle": {
+            "90.0": 10
+        },
+        "slicethickness": {
+            "5.5": 9,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "128*0*0*128": 10
+        }
+    },
+    "Apparent Diffusion Coefficient (mm2/s)": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 10
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10
+        },
+        "repetiontime": {
+            "2300.0": 10
+        },
+        "echotime": {
+            "63.2": 8,
+            "63.1": 1,
+            "63.0": 1
+        },
+        "flipangle": {
+            "90.0": 10
+        },
+        "slicethickness": {
+            "5.5": 9,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "128*0*0*128": 10
+        }
+    },
+    "OAx T2 PROPELLER": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 10
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10
+        },
+        "repetiontime": {
+            "7385.029": 10
+        },
+        "echotime": {
+            "106.344": 2,
+            "106.488": 2,
+            "106.776": 1,
+            "106.92": 2,
+            "106.632": 3
+        },
+        "flipangle": {
+            "142.0": 10
+        },
+        "slicethickness": {
+            "5.5": 9,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*384*384*0": 10
+        }
+    },
+    "OSag T1 FLAIR": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 11
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10,
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "1750.05": 10,
+            "1839.81": 1
+        },
+        "echotime": {
+            "24.96": 4,
+            "25.032": 1,
+            "24.984": 3,
+            "30.968": 1,
+            "25.008": 1,
+            "24.888": 1
+        },
+        "flipangle": {
+            "111.0": 10,
+            "160.0": 1
+        },
+        "slicethickness": {
+            "6.0": 9,
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*352*256*0": 10,
+            "0*288*192*0": 1
+        }
+    },
+    "OAx T1 FLAIR": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 11
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 10,
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "2275.02": 10,
+            "2115.54": 1
+        },
+        "echotime": {
+            "28.608": 3,
+            "28.584": 2,
+            "28.632": 2,
+            "29.456": 1,
+            "28.68": 1,
+            "28.56": 1,
+            "28.656": 1
+        },
+        "flipangle": {
+            "111.0": 10,
+            "160.0": 1
+        },
+        "slicethickness": {
+            "5.5": 10,
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*320*192*0": 10,
+            "0*288*192*0": 1
+        }
+    },
+    "t1_tse_dark-fluid_cor": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "2050.0": 2
+        },
+        "echotime": {
+            "14.0": 1,
+            "11.0": 1
+        },
+        "flipangle": {
+            "150.0": 2
+        },
+        "slicethickness": {
+            "5.0": 1,
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "0*320*224*0": 2
+        }
+    },
+    "t2_tirm_tra_dark-fluid": {
+        "Manufacturers": {
+            "SIEMENS": 4
+        },
+        "ManufacturersModelName": {
+            "Prisma": 1,
+            "Verio": 3
+        },
+        "repetiontime": {
+            "6800.0": 1,
+            "7500.0": 3
+        },
+        "echotime": {
+            "81.0": 1,
+            "85.0": 3
+        },
+        "flipangle": {
+            "150.0": 4
+        },
+        "slicethickness": {
+            "5.0": 4
+        },
+        "acquisitionmatrix": {
+            "0*320*224*0": 1,
+            "0*256*186*0": 3
+        }
+    },
+    "t1_mprage_sag_p2_iso_MPR_tra": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "1560.0": 2
+        },
+        "echotime": {
+            "1.65": 2
+        },
+        "flipangle": {
+            "8.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*256*232*0": 2
+        }
+    },
+    "t1_fs_tse_dark-fluid_tra": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "2190.0": 2
+        },
+        "echotime": {
+            "9.2": 2
+        },
+        "flipangle": {
+            "150.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*320*224*0": 2
+        }
+    },
+    "t1_mprage_sag_p2_iso": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "1560.0": 2
+        },
+        "echotime": {
+            "1.65": 2
+        },
+        "flipangle": {
+            "8.0": 2
+        },
+        "slicethickness": {
+            "1.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*256*232*0": 2
+        }
+    },
+    "t1_tse_dark-fluid_sag": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "2050.0": 2
+        },
+        "echotime": {
+            "9.2": 2
+        },
+        "flipangle": {
+            "150.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*320*224*0": 2
+        }
+    },
+    "t1_mprage_sag_p2_iso_MPR_sag": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "1560.0": 2
+        },
+        "echotime": {
+            "1.65": 2
+        },
+        "flipangle": {
+            "8.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*256*232*0": 2
+        }
+    },
+    "PosDisp: [5] t2_tse_tra": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Prisma": 1
+        },
+        "repetiontime": {
+            "3.15": 1
+        },
+        "echotime": {
+            "1.37": 1
+        },
+        "flipangle": {
+            "8.0": 1
+        },
+        "slicethickness": {
+            "1.6000000238419": 1
+        },
+        "acquisitionmatrix": {}
+    },
+    "resolve_3scan_trace_tra_160_p2_ADC": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "3130.0": 2
+        },
+        "echotime": {
+            "55.0": 2
+        },
+        "flipangle": {
+            "180.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "160*0*0*160": 2
+        }
+    },
+    "t2_tse_tra": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "5020.0": 2
+        },
+        "echotime": {
+            "105.0": 2
+        },
+        "flipangle": {
+            "150.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*448*314*0": 2
+        }
+    },
+    "resolve_3scan_trace_tra_160_p2_TRACEW": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Prisma": 2
+        },
+        "repetiontime": {
+            "3130.0": 2
+        },
+        "echotime": {
+            "55.0": 2
+        },
+        "flipangle": {
+            "180.0": 2
+        },
+        "slicethickness": {
+            "5.0": 2
+        },
+        "acquisitionmatrix": {
+            "160*0*0*160": 2
+        }
+    },
+    "T1W_IR+C": {
+        "Manufacturers": {
+            "Philips": 6,
+            "Philips Medical Systems": 9
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 6,
+            "Ingenia": 9
+        },
+        "repetiontime": {
+            "2000.0": 15
+        },
+        "echotime": {
+            "20.0": 15
+        },
+        "flipangle": {
+            "90.0": 15
+        },
+        "slicethickness": {
+            "6.0": 2,
+            "5.0": 12,
+            "7.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*272*180*0": 3,
+            "0*308*179*0": 9,
+            "0*272*173*0": 3
+        }
+    },
+    "dADC": {
+        "Manufacturers": {
+            "Philips": 3,
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3,
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "2219.8271484375": 1,
+            "2213.38793945312": 1,
+            "2213.48388671875": 1,
+            "2346.30712890625": 1,
+            "2342.2392578125": 1,
+            "2340.5712890625": 1
+        },
+        "echotime": {
+            "57.945": 1,
+            "57.51": 2,
+            "65.966": 3
+        },
+        "flipangle": {
+            "90.0": 6
+        },
+        "slicethickness": {
+            "5.0": 6
+        },
+        "acquisitionmatrix": {
+            "143*0*0*109": 3,
+            "114*0*0*87": 3
+        }
+    },
+    "3DT1W-MPRAGE_SAG_CS4": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "6.4326000213623": 1,
+            "6.43709993362426": 1,
+            "6.30469989776611": 1
+        },
+        "echotime": {
+            "2.975": 1,
+            "3.009": 1,
+            "2.932": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "1.1": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "sb0": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "2219.8271484375": 1,
+            "2213.38793945312": 1,
+            "2213.48388671875": 1
+        },
+        "echotime": {
+            "57.945": 1,
+            "57.51": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "143*0*0*109": 3
+        }
+    },
+    "sb1000": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "2219.8271484375": 1,
+            "2213.38793945312": 1,
+            "2213.48388671875": 1
+        },
+        "echotime": {
+            "57.945": 1,
+            "57.51": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "143*0*0*109": 3
+        }
+    },
+    "3DFLAIR-VISTA-SAG_CS7": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "4800.0": 3
+        },
+        "echotime": {
+            "255.343": 1,
+            "255.841": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "1.101": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "DWI HR": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "2219.8271484375": 1,
+            "2213.38793945312": 1,
+            "2213.48388671875": 1
+        },
+        "echotime": {
+            "57.945": 1,
+            "57.51": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "143*0*0*109": 3
+        }
+    },
+    "VWIP 3DT1W-MPRAGE_TRA_CS4": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "6.4326000213623": 1,
+            "6.43709993362426": 1,
+            "6.30469989776611": 1
+        },
+        "echotime": {
+            "2.975": 1,
+            "3.009": 1,
+            "2.932": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "SAG": {
+        "Manufacturers": {
+            "Philips": 1
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 1
+        },
+        "repetiontime": {
+            "6.4326000213623": 1
+        },
+        "echotime": {
+            "2.975": 1
+        },
+        "flipangle": {
+            "8.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 1
+        }
+    },
+    "SURVEY": {
+        "Manufacturers": {
+            "Philips": 3,
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3,
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "2.84459996223449": 3,
+            "2.86719989776611": 3
+        },
+        "echotime": {
+            "1.485": 3,
+            "1.492": 3
+        },
+        "flipangle": {
+            "20.0": 6
+        },
+        "slicethickness": {
+            "10.0": 6
+        },
+        "acquisitionmatrix": {
+            "168*0*0*140": 6
+        }
+    },
+    "VWIP 3DT1W-MPRAGE_SAG_CS4": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "6.4326000213623": 1,
+            "6.43709993362426": 1,
+            "6.30469989776611": 1
+        },
+        "echotime": {
+            "2.975": 1,
+            "3.009": 1,
+            "2.932": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "T2W_NEW_TRA": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "4599.99951171875": 3
+        },
+        "echotime": {
+            "109.656": 1,
+            "105.392": 1,
+            "111.436": 1
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*288*289*0": 3
+        }
+    },
+    "T1W_IR +C_FS": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "2000.0": 3
+        },
+        "echotime": {
+            "20.0": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "6.0": 2,
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*308*179*0": 3
+        }
+    },
+    "3DFLAIR_TRA_CS7": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "4800.0": 3
+        },
+        "echotime": {
+            "255.343": 1,
+            "255.841": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "ee3DFLAIR_TRA_CS7": {
+        "Manufacturers": {
+            "Philips": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia CX": 3
+        },
+        "repetiontime": {
+            "4800.0": 3
+        },
+        "echotime": {
+            "255.343": 1,
+            "255.841": 2
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "ORIG OAx DWI b=1000": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "4245.0": 1
+        },
+        "echotime": {
+            "82.5": 1
+        },
+        "flipangle": {
+            "90.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "96*0*0*128": 1
+        }
+    },
+    "OSag T1 FLAIR+C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "1840.23": 1
+        },
+        "echotime": {
+            "30.996": 1
+        },
+        "flipangle": {
+            "160.0": 1
+        },
+        "slicethickness": {
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*288*192*0": 1
+        }
+    },
+    "OAx DWI b=1000": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "4245.0": 1
+        },
+        "echotime": {
+            "82.5": 1
+        },
+        "flipangle": {
+            "90.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "96*0*0*128": 1
+        }
+    },
+    "3-pl Loc GRE": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "9.2": 1
+        },
+        "echotime": {
+            "2.4": 1
+        },
+        "flipangle": {
+            "30.0": 1
+        },
+        "slicethickness": {
+            "7.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*128*0": 1
+        }
+    },
+    "OCOR T1 FLAIR fs+C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "1871.5": 1
+        },
+        "echotime": {
+            "31.472": 1
+        },
+        "flipangle": {
+            "160.0": 1
+        },
+        "slicethickness": {
+            "6.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*288*192*0": 1
+        }
+    },
+    "OAx T1 FLAIR+C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "2115.54": 1
+        },
+        "echotime": {
+            "29.456": 1
+        },
+        "flipangle": {
+            "160.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "0*288*192*0": 1
+        }
+    },
+    "eADC:Mar 23 2021 19-59-21 CST": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "4245.0": 1
+        },
+        "echotime": {
+            "82.5": 1
+        },
+        "flipangle": {
+            "90.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "96*0*0*128": 1
+        }
+    },
+    "ADC (10^-6 mm\u00b2/s):Mar 23 2021 19-59-21 CST": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "4245.0": 1
+        },
+        "echotime": {
+            "82.5": 1
+        },
+        "flipangle": {
+            "90.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "96*0*0*128": 1
+        }
+    },
+    "OAx Prop T2": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 1
+        },
+        "ManufacturersModelName": {
+            "SIGNA Explorer": 1
+        },
+        "repetiontime": {
+            "4432.0": 1
+        },
+        "echotime": {
+            "87.456": 1
+        },
+        "flipangle": {
+            "160.0": 1
+        },
+        "slicethickness": {
+            "5.5": 1
+        },
+        "acquisitionmatrix": {
+            "0*320*320*0": 1
+        }
+    },
+    "3DT1W-MPRAGE_SAG": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "6.71019983291626": 1,
+            "6.61409997940063": 1,
+            "6.71080017089843": 1
+        },
+        "echotime": {
+            "3.118": 1,
+            "3.001": 1,
+            "3.081": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "1.1": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "T2W_FLAIR NEW": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "9000.0": 3
+        },
+        "echotime": {
+            "130.0": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*256*191*0": 3
+        }
+    },
+    "DWI": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "2346.30712890625": 1,
+            "2342.2392578125": 1,
+            "2340.5712890625": 1
+        },
+        "echotime": {
+            "65.966": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "114*0*0*87": 3
+        }
+    },
+    "V3DT1W-TRA": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "6.71019983291626": 1,
+            "6.61409997940063": 1,
+            "6.71080017089843": 1
+        },
+        "echotime": {
+            "3.118": 1,
+            "3.001": 1,
+            "3.081": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "e3DT1W-SAG": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "6.71019983291626": 1,
+            "6.61409997940063": 1,
+            "6.71080017089843": 1
+        },
+        "echotime": {
+            "3.118": 1,
+            "3.001": 1,
+            "3.081": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "e3DT1W-TRA": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "6.71019983291626": 1,
+            "6.61409997940063": 1,
+            "6.71080017089843": 1
+        },
+        "echotime": {
+            "3.118": 1,
+            "3.001": 1,
+            "3.081": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "V3DT1W-SAG": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "6.71019983291626": 1,
+            "6.61409997940063": 1,
+            "6.71080017089843": 1
+        },
+        "echotime": {
+            "3.118": 1,
+            "3.001": 1,
+            "3.081": 1
+        },
+        "flipangle": {
+            "8.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*220*218*0": 3
+        }
+    },
+    "T2W_MV_TRA": {
+        "Manufacturers": {
+            "Philips Medical Systems": 3
+        },
+        "ManufacturersModelName": {
+            "Ingenia": 3
+        },
+        "repetiontime": {
+            "3099.99951171875": 3
+        },
+        "echotime": {
+            "114.206": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "288*0*0*96": 3
+        }
+    },
+    "OSag T1 +C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 5
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 5
+        },
+        "repetiontime": {
+            "1750.05": 5
+        },
+        "echotime": {
+            "24.96": 3,
+            "24.984": 1,
+            "24.888": 1
+        },
+        "flipangle": {
+            "111.0": 5
+        },
+        "slicethickness": {
+            "5.0": 3,
+            "6.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*352*256*0": 5
+        }
+    },
+    "COR T1 +C": {
+        "Manufacturers": {
+            "GE MEDICAL SYSTEMS": 5
+        },
+        "ManufacturersModelName": {
+            "DISCOVERY MR750": 5
+        },
+        "repetiontime": {
+            "1831.83": 1,
+            "1966.83": 1,
+            "1756.98": 1,
+            "1800.3": 1,
+            "1831.68": 1
+        },
+        "echotime": {
+            "25.272": 2,
+            "24.888": 1,
+            "25.296": 2
+        },
+        "flipangle": {
+            "111.0": 5
+        },
+        "slicethickness": {
+            "5.0": 3,
+            "6.0": 2
+        },
+        "acquisitionmatrix": {
+            "0*352*256*0": 5
+        }
+    },
+    "PosDisp: [11] t1_tirm_cor_dark-fluid  FAT": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Verio": 1
+        },
+        "repetiontime": {
+            "1600.0": 1
+        },
+        "echotime": {
+            "8.6": 1
+        },
+        "flipangle": {
+            "150.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 1
+        }
+    },
+    "t1_tirm_tra_dark-fluid": {
+        "Manufacturers": {
+            "SIEMENS": 6
+        },
+        "ManufacturersModelName": {
+            "Verio": 6
+        },
+        "repetiontime": {
+            "1900.0": 5,
+            "2120.0": 1
+        },
+        "echotime": {
+            "8.6": 6
+        },
+        "flipangle": {
+            "145.0": 6
+        },
+        "slicethickness": {
+            "5.0": 6
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 6
+        }
+    },
+    "t1_tirm_cor_dark-fluid  FAT": {
+        "Manufacturers": {
+            "SIEMENS": 2
+        },
+        "ManufacturersModelName": {
+            "Verio": 2
+        },
+        "repetiontime": {
+            "1600.0": 2
+        },
+        "echotime": {
+            "8.6": 2
+        },
+        "flipangle": {
+            "150.0": 2
+        },
+        "slicethickness": {
+            "6.0": 1,
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 2
+        }
+    },
+    "ep2d_diff_3scan_trace_p2": {
+        "Manufacturers": {
+            "SIEMENS": 3
+        },
+        "ManufacturersModelName": {
+            "Verio": 3
+        },
+        "repetiontime": {
+            "4100.0": 3
+        },
+        "echotime": {
+            "98.0": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "156*0*0*129": 3
+        }
+    },
+    "localizer": {
+        "Manufacturers": {
+            "SIEMENS": 3
+        },
+        "ManufacturersModelName": {
+            "Verio": 3
+        },
+        "repetiontime": {
+            "8.6": 3
+        },
+        "echotime": {
+            "4.0": 3
+        },
+        "flipangle": {
+            "20.0": 3
+        },
+        "slicethickness": {
+            "7.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*256*230*0": 3
+        }
+    },
+    "t1_tirm_sag_dark-fluid": {
+        "Manufacturers": {
+            "SIEMENS": 7
+        },
+        "ManufacturersModelName": {
+            "Verio": 7
+        },
+        "repetiontime": {
+            "1600.0": 7
+        },
+        "echotime": {
+            "8.6": 7
+        },
+        "flipangle": {
+            "150.0": 7
+        },
+        "slicethickness": {
+            "5.0": 6,
+            "3.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 7
+        }
+    },
+    "ep2d_diff_3scan_trace_p2_ADC": {
+        "Manufacturers": {
+            "SIEMENS": 3
+        },
+        "ManufacturersModelName": {
+            "Verio": 3
+        },
+        "repetiontime": {
+            "4100.0": 3
+        },
+        "echotime": {
+            "98.0": 3
+        },
+        "flipangle": {
+            "90.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "156*0*0*129": 3
+        }
+    },
+    "PosDisp: [3] t2_tse_tra_320_p2": {
+        "Manufacturers": {
+            "SIEMENS": 3
+        },
+        "ManufacturersModelName": {
+            "Verio": 3
+        },
+        "repetiontime": {
+            "1600.0": 3
+        },
+        "echotime": {
+            "8.6": 3
+        },
+        "flipangle": {
+            "150.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 3
+        }
+    },
+    "t2_tse_tra_320_p2": {
+        "Manufacturers": {
+            "SIEMENS": 3
+        },
+        "ManufacturersModelName": {
+            "Verio": 3
+        },
+        "repetiontime": {
+            "4500.0": 3
+        },
+        "echotime": {
+            "99.0": 3
+        },
+        "flipangle": {
+            "120.0": 3
+        },
+        "slicethickness": {
+            "5.0": 3
+        },
+        "acquisitionmatrix": {
+            "0*320*256*0": 3
+        }
+    },
+    "PosDisp: [10] t1_tirm_cor_dark-fluid  FAT": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Verio": 1
+        },
+        "repetiontime": {
+            "1600.0": 1
+        },
+        "echotime": {
+            "8.6": 1
+        },
+        "flipangle": {
+            "150.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 1
+        }
+    },
+    "t2_space_dark-fluid_sag_p3_iso": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Prisma": 1
+        },
+        "repetiontime": {
+            "5000.0": 1
+        },
+        "echotime": {
+            "581.0": 1
+        },
+        "flipangle": {
+            "120.0": 1
+        },
+        "slicethickness": {
+            "1.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*256*0": 1
+        }
+    },
+    "t2_space_dark-fluid_sag_p3_iso_MPR_sag": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Prisma": 1
+        },
+        "repetiontime": {
+            "5000.0": 1
+        },
+        "echotime": {
+            "581.0": 1
+        },
+        "flipangle": {
+            "120.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*256*0": 1
+        }
+    },
+    "t2_space_dark-fluid_sag_p3_iso_MPR_tra": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Prisma": 1
+        },
+        "repetiontime": {
+            "5000.0": 1
+        },
+        "echotime": {
+            "581.0": 1
+        },
+        "flipangle": {
+            "120.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*256*0": 1
+        }
+    },
+    "PosDisp: [10] t1_tirm_cor_dark-fluid": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Verio": 1
+        },
+        "repetiontime": {
+            "1600.0": 1
+        },
+        "echotime": {
+            "8.6": 1
+        },
+        "flipangle": {
+            "150.0": 1
+        },
+        "slicethickness": {
+            "5.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 1
+        }
+    },
+    "t1_tirm_cor_dark-fluid": {
+        "Manufacturers": {
+            "SIEMENS": 1
+        },
+        "ManufacturersModelName": {
+            "Verio": 1
+        },
+        "repetiontime": {
+            "1600.0": 1
+        },
+        "echotime": {
+            "8.6": 1
+        },
+        "flipangle": {
+            "150.0": 1
+        },
+        "slicethickness": {
+            "3.0": 1
+        },
+        "acquisitionmatrix": {
+            "0*256*198*0": 1
+        }
+    }
+}
